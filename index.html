@@ -4,13 +4,13 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Ryan Nesbitt · Software Developer</title>
-    <meta name="description" content="Ryan Nesbitt is a software developer. Projects, experience and where to find me.">
+    <meta name="description" content="Ryan Nesbitt is an Engineering Manager at theScore. Projects, experience and where to find me.">
     <meta name="color-scheme" content="light dark">
     <meta property="og:title" content="Ryan Nesbitt · Software Developer">
     <meta property="og:description" content="Projects, experience and where to find me.">
-    <meta property="og:image" content="https://me.nesbittr.com/resources/ryan.jpg">
+    <meta property="og:image" content="https://nesbittr.com/resources/ryan.jpg">
     <link rel="icon" type="image/png" href="resources/favicon.png">
-    <link rel="stylesheet" href="css/style.css?v=2">
+    <link rel="stylesheet" href="css/style.css?v=3">
 </head>
 <body>
     <header class="site-header">
@@ -31,10 +31,10 @@
                 <p class="eyebrow">Hi, I'm Ryan 👋</p>
                 <h1>I build software, drink too much coffee, and occasionally ship side projects.</h1>
                 <p class="lede">
-                    I'm a software developer with a Computer Science background from the University of Guelph.
-                    I've worked across desktop apps in C# and .NET, Java microservices and APIs, and the
-                    Kubernetes and Docker tooling that ships them. Outside of code you'll find me playing hockey
-                    or slowpitch, or playing something on my PC or Switch.
+                    I'm an Engineering Manager at theScore, based in Ontario. I've spent the last several years
+                    at the intersection of software and DevOps: leading teams, building APIs, and making
+                    deployments boring in the best way with Kubernetes, Helm, ArgoCD and GitHub Actions.
+                    Outside of work you'll find me playing hockey or slowpitch, or gaming on my PC or Switch.
                 </p>
                 <div class="hero-actions">
                     <a class="btn primary" href="#projects">See my projects</a>
@@ -70,49 +70,67 @@
             <h2>Experience</h2>
             <ol class="timeline">
                 <li>
-                    <details>
+                    <details open>
                         <summary>
-                            <span class="role">Software Developer · <strong>NCR Corporation</strong></span>
-                            <span class="when">Jan 2019 – Aug 2019</span>
+                            <span class="role"><strong>theScore</strong> · Toronto (remote)</span>
+                            <span class="when">Apr 2024 – Present</span>
                         </summary>
-                        <p>Built RESTful APIs for NCR's banking products, designed in Swagger/OpenAPI and implemented as Java and Spring microservices running on Kubernetes with Docker.</p>
-                        <ul>
-                            <li>Wrote readable acceptance tests with Cucumber and built projects with Maven.</li>
-                            <li>Wrote the guide and scripts that let new co-ops stand up their own local dev cluster.</li>
-                            <li>Took part in PI and sprint planning and joined the coding standards committee.</li>
-                            <li>Started a co-op Slack channel to help new hires onboard faster.</li>
+                        <ul class="positions">
+                            <li><span class="pos">Engineering Manager</span><span class="when">Mar 2025 – Present</span></li>
+                            <li><span class="pos">Senior Release Engineer</span><span class="when">Apr 2024 – Mar 2025</span>
+                                <ul>
+                                    <li>Helped onboard teams to a unified deployment stack using Helm and ArgoCD, with automation in GitHub Actions.</li>
+                                    <li>Developed deployment automation to assist with manual tasks while complying with regulatory requirements.</li>
+                                </ul></li>
                         </ul>
-                        <p class="tags"><span>Java</span><span>Spring</span><span>OpenAPI</span><span>Kubernetes</span><span>Docker</span><span>Cucumber</span></p>
+                        <p class="tags"><span>Leadership</span><span>Helm</span><span>ArgoCD</span><span>GitHub Actions</span><span>Python</span></p>
                     </details>
                 </li>
                 <li>
                     <details>
                         <summary>
-                            <span class="role">Software Developer · <strong>Wescast Industries</strong></span>
-                            <span class="when">Jul 2018 – Sep 2018</span>
+                            <span class="role"><strong>NCR Voyix</strong> · Waterloo</span>
+                            <span class="when">Mar 2023 – Apr 2024</span>
                         </summary>
-                        <p>Hired onto the foundry floor, then pulled into the tech team as their only software developer. Debugged and rebuilt Windows applications covering everything from payroll to lab equipment that reports steel alloy compositions, and set up SQL jobs to keep their data flowing.</p>
-                        <p class="tags"><span>C#</span><span>.NET</span><span>SQL Server</span></p>
+                        <ul class="positions">
+                            <li><span class="pos">Software Engineer III, Team Lead</span><span class="when">Mar 2023 – Apr 2024</span>
+                                <p>Continued as a developer and DevOps team lead, working on processes to bring the product into the cloud and improving its stability and availability.</p></li>
+                        </ul>
+                        <p class="tags"><span>Team leadership</span><span>DevOps</span><span>Groovy</span><span>Cloud</span></p>
                     </details>
                 </li>
                 <li>
                     <details>
                         <summary>
-                            <span class="role">Software Developer · <strong>Trans Plus Systems</strong></span>
-                            <span class="when">Sep 2017 – Dec 2017</span>
+                            <span class="role"><strong>NCR Corporation</strong> · Waterloo</span>
+                            <span class="when">Jan 2019 – Mar 2023</span>
                         </summary>
-                        <p>Maintained dispatch software used to plan and coordinate shipment routes. Fixed over 100 bugs in a large legacy C# codebase and worked on a new GPS window feature.</p>
-                        <p class="tags"><span>C#</span><span>.NET</span><span>Legacy code</span></p>
+                        <ul class="positions">
+                            <li><span class="pos">Software Engineer II, Team Lead</span><span class="when">Mar 2022 – Mar 2023</span>
+                                <p>Led a team focused on growing our infrastructure as code, stabilizing the test environment, and updating our pipelines and release strategy.</p></li>
+                            <li><span class="pos">Software Engineer I</span><span class="when">May 2020 – Mar 2022</span>
+                                <p>Rejoined NCR as a full stack developer, focused on API development, end-to-end testing, and R&amp;D features for customers.</p></li>
+                            <li><span class="pos">Software Engineering Intern</span><span class="when">Jan 2019 – Aug 2019</span>
+                                <p>Built RESTful APIs as Java and Spring microservices on Kubernetes, and wrote the guide that let new co-ops stand up their own local dev cluster.</p></li>
+                        </ul>
+                        <p class="tags"><span>Java</span><span>Spring</span><span>Kubernetes</span><span>Docker</span><span>Infrastructure as code</span><span>Scrum</span></p>
                     </details>
                 </li>
                 <li>
                     <details>
                         <summary>
-                            <span class="role">Software Engineer · <strong>Laborie Medical Technologies</strong></span>
-                            <span class="when">May 2017 – Aug 2017</span>
+                            <span class="role"><strong>Earlier co-ops</strong> · Wescast, Trans Plus, Laborie</span>
+                            <span class="when">2017 – 2018</span>
                         </summary>
-                        <p>Built a Windows desktop application for urodynamics systems using C#, XAML and WPF, and got my first real experience with SQL. Also sharpened my ping pong skills considerably.</p>
-                        <p class="tags"><span>C#</span><span>WPF</span><span>XAML</span><span>SQL</span></p>
+                        <ul class="positions">
+                            <li><span class="pos">Software Developer · Wescast Industries</span><span class="when">Jul 2018 – Sep 2018</span>
+                                <p>Sole developer for the tech team, rebuilding Windows apps from payroll to lab equipment and setting up SQL jobs.</p></li>
+                            <li><span class="pos">Software Developer · Trans Plus Systems</span><span class="when">Sep 2017 – Dec 2017</span>
+                                <p>Fixed over 100 bugs in legacy C# dispatch software and built a new GPS window feature.</p></li>
+                            <li><span class="pos">Software Engineer · Laborie Medical Technologies</span><span class="when">May 2017 – Aug 2017</span>
+                                <p>Built a Windows desktop app in C#, XAML and WPF for urodynamics systems.</p></li>
+                        </ul>
+                        <p class="tags"><span>C#</span><span>.NET</span><span>WPF</span><span>SQL</span></p>
                     </details>
                 </li>
             </ol>
