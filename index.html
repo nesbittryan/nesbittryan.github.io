@@ -1,196 +1,147 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1" />
-        <meta http-equiv="x-ua-compatible" content="ie=edge">
-        <title>Home | Ryan Nesbitt</title>
-        <link rel="icon" href="resources/logo-border.bmp">
-        <link rel="stylesheet" type="text/css" href="css/style.css">
-        <link rel="stylesheet" type="text/css" href="css/bootstrap.css">
-        <link rel="stylesheet" type="text/css" href="css/collapse.css">
-        <link href="https://fonts.googleapis.com/css?family=Roboto" rel="stylesheet">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-        <script>
-            window.onscroll = function() {scrollFunction()};
-
-        function scrollFunction() {
-            if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
-                document.getElementById("topBtn").style.display = "block";
-            } else {
-                document.getElementById("topBtn").style.display = "none";
-            }
-        }
-        
-        function view(id) {
-            var el = document.getElementById(id);
-            el.scrollIntoView(true);
-        }
-            
-        function topFunction() {
-            document.body.scrollTop = 0; // For Safari
-            document.documentElement.scrollTop = 0; // For Chrome, Firefox, IE and Opera
-        }
-        </script>
-    </head>
-    <body>
-    <!-- Navigation Bar -->
-    <nav class="navbar navbar-toggleable-md navbar-dark  bg-inverse" style="height: 70px">
-        <div class="page-header bg-inverse ">
-            <h1 class="h1 bg-inverse mobile-title" style="color:white;">ryan nesbitt</h1>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ryan Nesbitt · Software Developer</title>
+    <meta name="description" content="Ryan Nesbitt is a software developer. Projects, experience and where to find me.">
+    <meta name="color-scheme" content="light dark">
+    <meta property="og:title" content="Ryan Nesbitt · Software Developer">
+    <meta property="og:description" content="Projects, experience and where to find me.">
+    <meta property="og:image" content="https://me.nesbittr.com/resources/ryan.jpg">
+    <link rel="icon" type="image/png" href="resources/favicon.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="wrap nav">
+            <a class="brand" href="#top">ryan nesbitt</a>
+            <nav aria-label="Sections">
+                <a href="#projects">Projects</a>
+                <a href="#experience">Experience</a>
+                <a href="#contact">Contact</a>
+            </nav>
         </div>
-        <div class="right white">
-            <input class="header-btn bouncy" type="button" onClick="view('jobs')" value="Jobs" />
-            <input class="header-btn bouncy" type="button" onClick="view('projects')" style="animation-delay:0.07s" value="Projects" />
-            <input class="header-btn bouncy" type="button" onClick="view('setup')" style="animation-delay:0.14s" value="Setup"/>
-            <input class="header-btn bouncy" type="button" onClick="view('links')" style="animation-delay:0.21s" value="Links"/>
-        </div>
-    </nav>
+    </header>
 
-    <center>
-        <div id="overview" class="section" style="background-color: white; color: #292b2c;">
-            <h1 class="section-header">Abstract</h1>
-            <div style="float:left;margin-right: 30px;margin-left: 30px">
-                <img src="resources/car_selfie.jpg" class="headshot">
-            </div>
-            <div style="font-size: 19px">
-                <p style="text-align: left;">Welcome to the personal website of myself, Ryan Nesbitt. You may be a potential employer, an envious colleague, or, most likely, lost. In any case, you are probably wondering who I am, and what this site can do for you. I am a <script> document.write(Math.floor((new Date() - new Date(1996, 4, 12)) / (60*60*24*1000*365)))</script> year old Software Developer, currently obtaining a Computer Science degree at the University of Guelph. I'll take care of your probable response: <code>print ("Incredible Ryan!");</code></p>
-                
-                <p style="text-align: left;">In all seriousness, this site highlights my previous software development industry experiences, my personal projects (coming soon), what I use when developing software, as well as some useful links on where to find me. Please use the jumpy buttons to easily find whichever section interests you, and feel free to shoot me an email or add me on LinkedIn! </p>
-                
-                <p style="text-align: left;">Outside of developing code, I also enjoy drinking copious amounts of coffee, playing video games and a variety of sports. Lifelong player of hockey, softball/slowpitch, soccer, as well as some lacrosse. I also spend some time in the gym when I'm not laying in bed watching Marvel movies. I play video games on my PC and on my Nintendo Switch; ask me what I'm playing!</p>
-            </div>
-            
-            <a href="#jobs" style="color: #292b2c;"><span class="fa fa-chevron-down down"></span></a>
-        </div>
-
-        <div id="jobs" class="section" style="background-color: #292b2c; color: white;">
-            <h1 class="section-header">Job History</h1>
-            <button class="collapsible">Laborie Medical Technologies</button>
-            <div id="laborie" class="content">
-                <br>
-                <p align="left">May 2017 - August 2017</p>
-                <p align="left">My co-op adventure started at Laborie, and I was very lucky to get accepted as a Software Engineer at this amazing company. They were a urodynamics company, making both hardware and software systems for their products. The only negative about my time here was having to spend hours driving between the Mississauga office, and my house in Guelph. Here I greatly increased my confidence, as well as sharpened my ping pong skills.
-                <br></p>
-                <p align="left">Here I was introduced to programming in C#, a language I would fall in love with. I was using C# and XAML to create a windows application using the WPF subsystem of the .NET framework. I also got my first experience with SQL, which was one of my goals for this term. I learned a lot on this term, and I had a lot of fun with the corporate culture Laborie had to offer.</p>
-                <br>
-            </div>
-            <button class="collapsible">Trans Plus Systems Corp.</button>
-            <div id="transplus" class="content">
-                <br>
-                <p align="left">September 2017 - December 2017</p>
-                <p align="left">My second position was as a Software Developer at a smaller company, Trans Plus. They created and maintained a legacy software that is used by transporation dispatchers to plan and cordinate routes for shipments. They were also using C#, so this allowed me to jump in quickly and get started. Over my term I fixed over 100 bugs (I was proud of reaching this milestone), as well as working on a new GPS window feature. This position increased my ability to read, and comprehend older code. It forces you to get into the mindset and try and understand why soemthing was written in a certain way, to fix the problem while also not introducing any new ones.
+    <main id="top">
+        <section class="hero wrap">
+            <img class="avatar" src="resources/ryan.jpg" alt="Ryan Nesbitt" width="160" height="160">
+            <div>
+                <p class="eyebrow">Hi, I'm Ryan 👋</p>
+                <h1>I build software, drink too much coffee, and occasionally ship side projects.</h1>
+                <p class="lede">
+                    I'm a software developer with a Computer Science background from the University of Guelph.
+                    I've worked across desktop apps in C# and .NET, Java microservices and APIs, and the
+                    Kubernetes and Docker tooling that ships them. Outside of code you'll find me playing hockey
+                    or slowpitch, or playing something on my PC or Switch.
                 </p>
-                <br>
+                <div class="hero-actions">
+                    <a class="btn primary" href="#projects">See my projects</a>
+                    <a class="btn" href="mailto:ryannesb@gmail.com?subject=Hey%20Ryan">Say hello</a>
+                </div>
             </div>
-            <button class="collapsible">Wescast Industries</button>
-            <div id="wescast" class="content">
-                <br>
-                <p align="left">July 2018 - September 2018</p>
-                <p align="left">After I had a health scare in April of 2018 (missed exams and interviews for a position, with 2 weeks in the hospital) I applied as a Molten Iron Pour Student at Wescast, an automotive part manufactorer. After talking about my schooling with a few individuals in the break room, the upper-office tech team learned of me, and pulled me off of the floor to help on their software. The team consisted of two mainly hardware team members and me, a student with some basic knowledge.
-                <br></p>
-                <p align="left">Over my time here, I learned a lot as I was the only software developer they had in a few years. I used my skills at creating windows applications to debug and recreate updated applications used to control things from payroll to labtech equipment showing steel alloy compositions. I was also introduced to server and database management, setting up several SQL jobs to keep their massive amounts of data flowing. This was a good learning experience, but I did feel overwhelmed trying to learn without guidance, which is why I didn't return.</p>
-                <br>
+        </section>
+
+        <section id="projects" class="section wrap">
+            <h2>Projects</h2>
+            <div class="cards">
+                <article class="card featured">
+                    <div class="card-icon" aria-hidden="true">🎁</div>
+                    <h3>Splitmas</h3>
+                    <p>A web app that helps you coordinate gift giving with friends and family.</p>
+                    <div class="card-links">
+                        <a class="btn primary" href="https://splitmas.nesbittr.com">Visit splitmas.nesbittr.com <span aria-hidden="true">→</span></a>
+                        <a class="btn" href="https://github.com/nesbittryan/splitmas">Source</a>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-icon" aria-hidden="true">🌐</div>
+                    <h3>This site</h3>
+                    <p>My little corner of the internet. Plain HTML and CSS, hosted on GitHub Pages.</p>
+                    <div class="card-links">
+                        <a class="btn" href="https://github.com/nesbittryan/nesbittryan.github.io">Source</a>
+                    </div>
+                </article>
             </div>
-            <button class="collapsible">NCR Corporation</button>
-            <div id="ncr" class="content">
-                <br>
-                <p align="left">January 2019 - August 2019</p>
-                <h4 align="left">About NCR</h4>
-                <p align="left">NCR (National Cash Register) is a company that has been around for over 135 years! Being in software, I never imagined I would be a part of an organization this historic. It is easy to see how they have remained a competitive company this long. They began by manufacturing the first mechanical cash registers back in 1879. Since then, they have evolved from a hardware company, to a software-first company. They have been able to see the direction the market is going and grow along with it. They have POS systems and machines in most public touchpoints, from retail to stadiums to airports. They also create solutions for bank transformation. This is the team I was a part of. They have sales offices worldwide, a headquarters in Atlanta, and many software teams around the globe.</p>
-                <br>
-                
-                <h4 align="left">Job Description</h4>
-                <p align="left">My role here was a Software Developer, a role by now I am very accustomed to. I was responsible for designing, writing, reviewing, testing and demoing code. I was already experienced doing these activities from previous positions, and in class experience, so nothing about my role here came as a shock. Where this position differed is the techology used, as my experience previously was mainly using C# (with some Java) on front-end applications. I also have never really gotten too hands on with back-end and dev-ops tasks. Some new stuff I got experience with here was creating API's to be consumed by our customers front end application, using YAML (a new markup language for me). We also used a custom in house tool to write code in YAML with Java, something unique to NCR. Once getting the hang of it, I found it very interesting and easy to write. I also got more experience with deployment, and using Kubernetes and Docker which has been very helpful to my understanding of deploying solutions. I also got acquainted with a new tool for writing tests, Cucumber. Overall, I got to interact with many different technologies and people, and it kept my work very interesting.</p>
-                <br>
-                
-                <h4 align="left">Tools and Technology</h4>
-                <p align="left">I got the opportunity to work with many development tools. I used both Eclipse and IntelliJ for Java development. Maven was used to build the projects, and Cucumber was used for writing readable test steps. I used Visual Studio Code as my goto YAML editor, using several plugins for YAML and Swagger Open API 2.0 development. We used BitBucket with Git, and Jira, for project management and sprint tracking. The product itself was a Microservice architecture running on a Kubernetes deployment cluster with Docker containers. I got first hand experience with all of these tools and it easily the most new tech I've gotten to experience on a job. NCR is a cutting edge company, and had several talks directly from Google and Microsoft and other big companies on how to use their newest offerings such as cloud tech.</p>
-                <br>
-                
-                
-                <h4 align="left">Goals</h4>
-                <p align="left">1. My first goal was to build better team relationships as well as joining in with team activities. I was able to get to know many people, and creating some good relationships with my fellow coops as well as my scrum team members, so I believe I was successful. During my first term, I was a team leader for our team-bonding event of curling, since I had some prior experience in high school. This was a fun event, and althought I was nervous at first, I even led our team to a win! Other events I participated in were team lunches, which are a good way to talk about non-work stuff with my coworkers. I have found that because I feel comfortable with my team and coworkers, I am able to better contribute to team meetings as I am more confident.
-                <br>
-                <p align="left">2. My second goal for term one was to become better at writing in regards to emails and coding review comments. Previously, I have struggled with sending emails as I am worried about coming of too serious, and my spelling can suffer from fast typing (especially with coffee). I was able to complete this goal by taking my time and just having generally more confidence, causing me to not overthinking the minutia of emails, like the tone. Over my time here, I have had to send many emails to the entire team (100+ people) as well as to product owners and architects, things that would both previously scare me a lot more than it does now.</p>
-                <br>
-                <p align="left">3. My final goal of term one was to improve my technology stack knowledge by working with new tools. I was able to complete this one with flying colours, using new tools for everything from IDE to languages to frameworks. I am really pleased to now have knowledge on creating RESTful APIs in Swagger with YAML, something I had previously never done, and seemed daunting to learn. I also got familiar with Java and Spring frameworks to create microservices. My deployment stack also got boosted with Kubernetes and Docker knowledge, something important in todays container based world.</p>
-                <br>
-                <p align="left">4. My first goal for my second term was to get more experience in the dev-ops domain. I was able to complete this goal through creating resources and scripts to help automate and inform. I created scripts for me to help automate things like building and deploying local containers, updating clusters and checking build status. I also created a document to follow for creating a dev cluster, something that is tough for new hires with no previous experience like when I started. When I began, we were told not too, as it takes to long, but now, with the guide, every new coop is able to set up a local cluster. Writing this guide was filled with lots of trial and error and helped me learn more about Kubernetes and deployment.</p>
-                <br>
-                <p align="left">5. My second goal of term two was to increase my contributions and involvment in higher level design. In term one, I was able to ask questions and learn about the product when I needed to, and write the code as defined. In term two, I wanted to actually contribute and design new components with the team. I was able to do this through three routes. One was during our PI (product increment) planning, where we plan our stories and rough ideas for the next PI (4-6 sprints). I was able to elicit important questions in regard to design, and answer others questions in ways I hadn't done before. Another way was through scrum team sprint planning and design meetings, where I was able to apply my knowledge into story requirement eliciting, and help drive design decisions. The third way was joining the coding standards committee, something that helped me influence all of the code designed and writtern, to comply with best standards we came up with.</p>
-                
-                <br><p align="left">6. My final coop goal was to make myself more of a leader, and more accessible to others. I used this goal to help the coops coming in at the beginning of my second term, to help them onboard and hopefully teach them good practices and make them better leaders themselves. I was able to do this by creating a slack channel for coops, and using to to distribute info between each other. Also, I was often asked questions and for advice on different topics, from coop tasks to coding tasks. I found the new hires onboarded much quicker during my second term than my first term. While potentially they could just be way more intuitive and smarter students, I think some credit does go to me and the other 8 month coops for our work.</p>
-                <br>
-                
-                <h4 align="left">Conclusion</h4>
-                <p align="left">Over my quick 8 months here at NCR, I was able to acomplish a lot. I was given more free reign to complete work than I ever had before, and as a result became more confident and independant. This confidence led me to become a more vocal, and better, team member as well. I'd like to thank the Omega scrum team for being very welcoming, helpful, and most of all patient with me throughout my term. I think they made a big difference in my experience, giving me opportunities to complete interesting stories and not just stuck on boring tasks. I also hope I was able to impact my team, and NCR, and maybe this won't be the last time our paths cross.</p>
-                <br>
-            </div>
-            <a href="#projects" style="color: white;"><span class="fa fa-chevron-down down"></span></a>
-        </div>
+        </section>
 
-        <div id="projects" class="section" style="background-color: yellowgreen; color: white;">
-            <h1 class="section-header">Personal Projects</h1>
-            <p>(Content coming soon...)</p>
-            <a href="#setup" style="color: white;"><span class="fa fa-chevron-down down"></span></a>
-        </div>
+        <section id="experience" class="section wrap">
+            <h2>Experience</h2>
+            <ol class="timeline">
+                <li>
+                    <details>
+                        <summary>
+                            <span class="role">Software Developer · <strong>NCR Corporation</strong></span>
+                            <span class="when">Jan 2019 – Aug 2019</span>
+                        </summary>
+                        <p>Built RESTful APIs for NCR's banking products, designed in Swagger/OpenAPI and implemented as Java and Spring microservices running on Kubernetes with Docker.</p>
+                        <ul>
+                            <li>Wrote readable acceptance tests with Cucumber and built projects with Maven.</li>
+                            <li>Wrote the guide and scripts that let new co-ops stand up their own local dev cluster.</li>
+                            <li>Took part in PI and sprint planning and joined the coding standards committee.</li>
+                            <li>Started a co-op Slack channel to help new hires onboard faster.</li>
+                        </ul>
+                        <p class="tags"><span>Java</span><span>Spring</span><span>OpenAPI</span><span>Kubernetes</span><span>Docker</span><span>Cucumber</span></p>
+                    </details>
+                </li>
+                <li>
+                    <details>
+                        <summary>
+                            <span class="role">Software Developer · <strong>Wescast Industries</strong></span>
+                            <span class="when">Jul 2018 – Sep 2018</span>
+                        </summary>
+                        <p>Hired onto the foundry floor, then pulled into the tech team as their only software developer. Debugged and rebuilt Windows applications covering everything from payroll to lab equipment that reports steel alloy compositions, and set up SQL jobs to keep their data flowing.</p>
+                        <p class="tags"><span>C#</span><span>.NET</span><span>SQL Server</span></p>
+                    </details>
+                </li>
+                <li>
+                    <details>
+                        <summary>
+                            <span class="role">Software Developer · <strong>Trans Plus Systems</strong></span>
+                            <span class="when">Sep 2017 – Dec 2017</span>
+                        </summary>
+                        <p>Maintained dispatch software used to plan and coordinate shipment routes. Fixed over 100 bugs in a large legacy C# codebase and worked on a new GPS window feature.</p>
+                        <p class="tags"><span>C#</span><span>.NET</span><span>Legacy code</span></p>
+                    </details>
+                </li>
+                <li>
+                    <details>
+                        <summary>
+                            <span class="role">Software Engineer · <strong>Laborie Medical Technologies</strong></span>
+                            <span class="when">May 2017 – Aug 2017</span>
+                        </summary>
+                        <p>Built a Windows desktop application for urodynamics systems using C#, XAML and WPF, and got my first real experience with SQL. Also sharpened my ping pong skills considerably.</p>
+                        <p class="tags"><span>C#</span><span>WPF</span><span>XAML</span><span>SQL</span></p>
+                    </details>
+                </li>
+            </ol>
+        </section>
 
-        <div id="setup" class="section" style="background-color: white; color: #292b2c;">
-            <h1 class="section-header">Computer Setup</h1>
-            <div id="pc">
-                <h4>PC</h4>
-                <p>2 24" Samsung Curved Monitors</p>
-                <p>Ducky One 2 Tenkeyless Mechanical Keyboard (brown switches), Razer DeathAdder Elite Mouse, SteelSeries Arctis 7 Bluetooth Headset, Mounted Boom Mic</p>
-                <p>AMD Ryzen 5 3600 CPU @ 4.20 GHz Max Boost, 6 cores, 12 threads</p>
-                <p>MSI Radeon RX 580 with 16 GB RAM</p>
-                <p> </p>
-                
-            </div><br>
-            <div id="software">
-                <h4>Software</h4>
-                <p>Text Editors/IDEs: Visual Studio Code, Brackets, Eclipse, IntelliJ, Visual Studio 2019, notepad++, </p>
-                <p>Management Tools: VSTS, Git, Bitbucket, Jira, Redmine, Github, Sourcetree</p>
+        <section id="contact" class="section wrap contact">
+            <h2>Find me</h2>
+            <p>The best way to reach me is email, or connect with me on LinkedIn.</p>
+            <ul class="socials">
+                <li><a href="mailto:ryannesb@gmail.com?subject=Hey%20Ryan">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 2.4V17h16V7.4l-8 5.3-8-5.3zM5.6 7 12 11.3 18.4 7H5.6z"/></svg>
+                    Email</a></li>
+                <li><a href="https://www.linkedin.com/in/ryan-nesbitt-94875713a/">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+                    LinkedIn</a></li>
+                <li><a href="https://github.com/nesbittryan">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57v-2.04c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .1-.78.42-1.3.76-1.6-2.67-.31-5.47-1.34-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.62-5.48 5.92.42.36.81 1.1.81 2.22v3.29c0 .32.21.69.82.57A12 12 0 0 0 12 .3z"/></svg>
+                    GitHub</a></li>
+                <li><a href="https://twitter.com/ryan_james_44">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.4l-5.8-7.58-6.64 7.58H.48l8.6-9.83L0 1.15h7.59l5.24 6.93 6.07-6.93zm-1.29 19.5h2.04L6.48 3.24H4.3l13.31 17.41z"/></svg>
+                    X / Twitter</a></li>
+            </ul>
+        </section>
+    </main>
 
-                <p></p>
-            </div>
-            
-            <a href="#links" style="color: #292b2c;"><span class="fa fa-chevron-down down"></span></a>
-        </div>
+    <footer class="wrap footer">
+        <p>© <span id="year">2026</span> Ryan Nesbitt</p>
+    </footer>
 
-        <div id="links" class="section" style="background-color: #292b2c; color: white;">
-            <h1 class="section-header">Find Me</h1>
-            <a href="https://www.linkedin.com/in/ryan-nesbitt-94875713a/">
-                <i class="fa fa-linkedin-square fa-3x icon" aria-hidden="true"></i>
-            </a>
-            <a href="mailto:ryannesb@gmail.com?Subject=Hey%20Ryan">
-                <i class="fa fa-at fa-3x icon" aria-hidden="true"></i>
-            </a>
-            <a href="https://twitter.com/ryan_james_44">
-                <i class="fa fa-twitter-square fa-3x icon" aria-hidden="true"></i>
-            </a>
-            <a href="https://github.com/nesbittryan">
-                <i class="fa fa-github-square fa-3x icon" aria-hidden="true"></i>
-            </a>
-       </div>
-       
-        <button onclick="topFunction()" id="topBtn" title="Top">&uarr;</button>
-    </center>
-    <script>
-    var coll = document.getElementsByClassName("collapsible");
-    var i;
-
-    for (i = 0; i < coll.length; i++) {
-        coll[i].addEventListener("click", function() {
-            this.classList.toggle("active");
-            var content = this.nextElementSibling;
-            if (content.style.maxHeight){
-                content.style.maxHeight = null;
-            } else {
-                content.style.maxHeight = content.scrollHeight + "px";
-            } 
-        });
-    }
-    </script>
-    </body>
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
 </html>
